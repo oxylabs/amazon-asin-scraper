@@ -1,6 +1,6 @@
 # Amazon ASIN Scraper
 
-[![Amazon_scraper (1)](https://github.com/oxylabs/amazon-asin-scraper/blob/main/23-Amazon-asin-scraper.png)](https://oxylabs.io/products/scraper-api/ecommerce/amazon?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=amazon-asin-scraper-github&transaction_id=102f49063ab94276ae8f116d224b67) 
+[![Amazon_scraper (1)](https://github.com/oxylabs/amazon-asin-scraper/blob/main/23-Amazon-asin-scraper.png)](https://oxylabs.io/products/scraper-api/ecommerce/amazon?utm_source=github&utm_medium=referral&utm_content=amazon-asin-scraper&utm_campaign=banner&groupid=877) 
 
 <p align="left">
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -86,7 +86,7 @@ In case the code doesn't work or your project is of bigger scale, please refer t
 
 ### Scraping with Oxylabs API
 
-Now, we'll demonstrate how to collect Amazon ASIN data with [Oxylabs API](https://oxylabs.io/products/scraper-api/web). Keep in mind that you'll need an active subscription for this part, whether that's a paid one or a free trial. 
+Now, we'll demonstrate how to collect Amazon ASIN data with [Oxylabs API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=amazon-asin-scraper&groupid=877). Keep in mind that you'll need an active subscription for this part, whether that's a paid one or a free trial. 
 
 To get a free, 7-day trial, please go to our self-service [dashboard](https://dashboard.oxylabs.io/en/). 
 
