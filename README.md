@@ -86,9 +86,9 @@ In case the code doesn't work or your project is of bigger scale, please refer t
 
 ### Scraping with Oxylabs API
 
-Now, we'll demonstrate how to collect Amazon ASIN data with [Oxylabs API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=amazon-asin-scraper&groupid=877). Keep in mind that you'll need an active subscription for this part, whether that's a paid one or a free trial. 
+Now, we'll demonstrate how to collect Amazon ASIN data with [Oxylabs API](https://oxylabs.io/products/scraper-api/web?utm_source=github&utm_medium=referral&utm_content=amazon-asin-scraper&groupid=877). Keep in mind that you'll need an active subscription for this part. 
 
-To get a free, 7-day trial, please go to our self-service [dashboard](https://dashboard.oxylabs.io/en/). 
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment. 
 
 ## How it works
 
