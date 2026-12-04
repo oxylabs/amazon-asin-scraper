@@ -21,10 +21,27 @@
     + [Scraping with Oxylabs API](#scraping-with-oxylabs-api)
   * [How it works](#how-it-works)
     + [Output Example](#output-example)
+  * [What is an Amazon ASIN?](#what-is-an-amazon-asin)
+  * [Practical use cases](#practical-use-cases)
+  * [Why choose Oxylabs?](#why-choose-oxylabs)
+  * [FAQ](#faq)
+  * [Learn more](#learn-more)
+  * [Contacts](#contacts)
 
 In this tutorial, we'll demonstrate how to collect Amazon ASIN (Standard Identification Number) data for free. 
 
 If you need this data on a bigger scale, please refer to the 2nd part of the tutorial, where we use Oxylabs API for extracting this data. 
+
+## What is an Amazon ASIN?
+
+An ASIN (Amazon Standard Identification Number) is the ten-character code Amazon gives every
+product, for example `B096N2MV3H`. It appears in the product URL after `/dp/`, and it is the key
+that ties a listing to its price, offers, reviews and sellers. Collect the ASINs on a category or
+search page and you have the index you need to pull everything else about those products.
+
+An Amazon ASIN scraper gathers those codes for you. This repository covers two ways to do it: the
+free Python tool below, for a single page, and the Oxylabs API, which returns parsed Amazon results
+at scale.
 
 ### Free Amazon ASIN Scraper
 
@@ -232,3 +249,63 @@ If you have any questions, feel free to contact our 24/7 support team
 via live chat or [<u>email</u>](mailto:support@oxylabs.io).
 
 Looking to scrape more other Amazon data? [Amazon Review Scraper](https://github.com/oxylabs/amazon-review-scraper), [Handle Amazon CAPTCHA](https://github.com/oxylabs/how-to-handle-amazon-captcha), [How to Scrape Amazon Prices](https://github.com/oxylabs/how-to-scrape-amazon-prices), [Scraping Amazon Product Data](https://github.com/oxylabs/how-to-scrape-amazon-product-data)
+
+## Practical use cases
+
+| Use case | What the ASINs are for |
+| --- | --- |
+| Building a product index | A list of ASINs per category or keyword to feed into price and offer tracking |
+| Price and offer monitoring | Look up each ASIN's current price, Buy Box and competing offers |
+| Competitor catalogue mapping | See which ASINs a competitor sells and when new ones appear |
+| Catalogue matching | Match your own SKUs to Amazon listings through their ASINs |
+| Review and rating tracking | Follow ratings per ASIN over time |
+| Market and assortment research | Measure how many products rank for a search term, and which |
+
+## Why choose Oxylabs?
+
+- **Any Amazon marketplace:** collect ASINs from any domain, with proxies in 195 countries.
+- **Built-in proxy management:** a 177M+ rotating proxy pool across 195 countries, so you don't manage IPs yourself.
+- **Access handled for you:** CAPTCHA handling, JavaScript rendering and AI-driven fingerprinting are included.
+- **Structured output on demand:** results as clean JSON, HTML or Markdown, instead of parsing raw pages yourself.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=amazon-asin-scraper&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+## FAQ
+
+### Where do I find a product's ASIN?
+
+In the product URL, right after `/dp/` — for example `amazon.com/dp/B096N2MV3H`. It is also listed
+in the product information table on the listing page.
+
+### Is it legal to scrape Amazon ASINs?
+
+Scraping publicly available data is generally allowed, but the answer depends on your jurisdiction,
+the data you collect and how you use it. Respect Amazon's terms, avoid personal data and get legal
+advice for your specific project.
+
+### Can I collect ASINs from any Amazon marketplace?
+
+Yes. Set the `domain` parameter for the marketplace you want — `com`, `co.uk`, `de`, `co.jp` and so
+on — and the results come from that site.
+
+### Should I use the free tool or the API?
+
+Use the free tool for a single page and small volumes. Use the API when you need many pages,
+several marketplaces, or reliable access without maintaining proxies.
+
+### What can I do with an ASIN once I have it?
+
+Query the product, offer listing, reviews or seller endpoints with it. The ASIN is the identifier
+every Amazon endpoint accepts.
+
+## Learn more
+
+- [Oxylabs Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=amazon-asin-scraper&groupid=877) — all parameters and request samples.
+- [Web API pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=amazon-asin-scraper&groupid=877)
+- [All Oxylabs integrations](https://oxylabs.io/resources/integrations?utm_source=github&utm_medium=referral&utm_content=amazon-asin-scraper&groupid=877)
+
+Other Amazon repositories: [Amazon Scraper](https://github.com/oxylabs/amazon-scraper), [Scraping Amazon Product Data](https://github.com/oxylabs/how-to-scrape-amazon-product-data), [How to Scrape Amazon Prices](https://github.com/oxylabs/how-to-scrape-amazon-prices), [Handle Amazon CAPTCHA](https://github.com/oxylabs/how-to-handle-amazon-captcha)
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=amazon-asin-scraper&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
